@@ -1,0 +1,16 @@
+# robots.txt for U Vape Cart (https://www.uvapecart.co.uk)
+User-agent: *
+Allow: /
+Allow: /shop
+Allow: /about
+Allow: /terms-and-conditions
+Allow: /privacy-policy
+Allow: /contact
+
+# Disallow cart/checkout & internal parameter states from indexing
+Disallow: /cart
+Disallow: /checkout
+Disallow: /*?sort=*
+Disallow: /*?filter=*
+
+Sitemap: https://www.uvapecart.co.uk/sitemap.xml
